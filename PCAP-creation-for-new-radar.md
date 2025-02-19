@@ -8,9 +8,15 @@ Prerequisites
 
 The basic idea is that you run through a scenario with two outputs: a PCAP file that captures what happens on the network, with data in there that logs when something is instigated, and an MP4 file that captures the action done on the MFD or computer.
 
+
+## Generic radar data
+
+Please create pictures, screenshots, text files, or whatever that give as much information about the radar as possible. At the very least
+we need to know the _model_, _serial number_ (hopefully the MFD shows this somewhere!) and any other information you can find.
+
 ## PCAP
 
-Download and install either `tcpdump` or `Wireshark` (GUI) and learn a bit to work with it.
+Download and install either `tcpdump` or `Wireshark` (GUI) and learn how to make recordings with it.
 
 ## log_to_network
 
