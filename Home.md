@@ -14,6 +14,15 @@ For now, this project is not really intended for you, as there are many rough ed
 
 _However_, if you are just interested in running this, go ahead and try it out.
 
+## Hardware requirements
+
+You will require a computer networked using wired ethernet to your radar. 
+
+Mayara will run on MacOS, Linux and Microsoft Windows, with all three considered major platforms for it.
+
+My experience with router-level devices running OpenWRT and such is that armv7 devices sometimes seem to struggle. Sometimes it's fine
+sometimes it's not. Slightly more expensive routers running aarch64 (64 bit ARM) and a little more RAM (> 128 MB) run fine.
+
 ## Installing binary releases
 
 There are no binary releases yet, but you can find daily builds at: https://github.com/keesverruijt/mayara/actions
