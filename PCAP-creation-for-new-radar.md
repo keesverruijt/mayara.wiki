@@ -57,10 +57,10 @@ For each setting (gain, sea, rain, etc.) do the following:
 
 - Set the radar to a normal picture so you see a standard picture.
 - Start the PCAP.
-- Enter '<setting> <value>' followed by enter in `log_to_network`, for example: 'sea 0'.
+- Enter `{setting} {value}` followed by enter in `log_to_network`, for example: `sea 0`.
 - Set the sea control to 0 in the MFD. 
 - Wait 1 second.
-- Enter '<setting> <value>' followed by enter in `log_to_network` for the next value, for example 'sea 1'.
+- Enter `{setting} {value}` followed by enter in `log_to_network` for the next value, for example `sea 1`.
 - Set the control to the next value (for example, sea control to 1) in the MFD.
 - If this is a numeric setting with a large range, you can skip some values, e.g. if 'sea' has value 0..100 make sure you have 0, 1, 50, 99 and 100 in the file.
 - Stop the PCAP.
